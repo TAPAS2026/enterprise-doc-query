@@ -1,5 +1,4 @@
 # enterprise-doc-query
-=======
 ## Project structer
 Enterprise_Knowledge_Dashboard/
 ├── requirements.txt
