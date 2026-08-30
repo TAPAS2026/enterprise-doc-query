@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # enterprise-doc-query
 =======
 ## Project structer
