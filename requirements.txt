@@ -1,0 +1,13 @@
+langchain
+chromadb
+faiss-cpu
+openai
+streamlit
+pandas
+PyPDF2
+sentence-transformers
+langchain-huggingface
+langchain-ollama
+pypdf
+FAISS
+Chroma
