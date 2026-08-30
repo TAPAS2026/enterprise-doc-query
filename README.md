@@ -27,17 +27,20 @@ The Enterprise Knowledge Dashboard enables organizations to:
 - ❓ Ask natural language questions about the uploaded content.
 - 🤖 Get AI-generated validated responses.
 - 📜 Review system logs for traceability.
+
 This project demonstrates how **RAG pipelines** can be integrated with a user-friendly interface for enterprise knowledge management.
+
 ### 1. Clone the Repository
+
 ```bash
-git clone https://github.com/your-username/enterprise-knowledge-dashboard.git
-cd enterprise-knowledge-dashboard
+git clone git clone https://github.com/TAPAS2026/enterprise-doc-query.git
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate      # Windows
 pip install -r requirements.txt
 streamlit run ui/interface.py #Run the Application
+
 
 ### Usage Guide
 Step 1: Upload Documents
